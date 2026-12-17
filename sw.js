@@ -2,7 +2,7 @@
 /* Service workers have no URL.createObjectURL, but Scramjet captures it at load time. Only the huge data: URL path needs it. */
 if (!URL.createObjectURL) { URL.createObjectURL = () => { throw new Error('createObjectURL is not available in a service worker'); }; URL.revokeObjectURL = () => { }; }
 importScripts('scram/scramjet_bundled.js', 'scram/common.js');
-const V = 'macweb-v15', JARCACHE = 'mw-sj', SHELL = ['./', 'index.html', 'manifest.webmanifest', 'icon-192.png', 'icon-512.png'];
+const V = 'macweb-v17', JARCACHE = 'mw-sj', SHELL = ['./', 'index.html', 'manifest.webmanifest', 'icon-192.png', 'icon-512.png'];
 const BASE = new URL('./', self.registration.scope).href, PREFIX = new URL('~sj/', BASE);
 const P_COOKIES = new URL('scram/cookies.json', BASE).pathname, P_COOKIE = new URL('scram/cookie', BASE).pathname, P_CLEAR = new URL('scram/cookie-clear', BASE).pathname;
 
