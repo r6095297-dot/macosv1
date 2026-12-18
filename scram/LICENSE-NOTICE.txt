@@ -1,3 +1,0 @@
-scramjet_bundled.js is Scramjet 2.1.0 by Mercury Workshop, licensed under AGPL-3.0-only.
-Source code: https://github.com/MercuryWorkshop/scramjet
-If you run this site publicly, the AGPL applies to that file: keep this notice and make its source available to your users (the link above does that).
